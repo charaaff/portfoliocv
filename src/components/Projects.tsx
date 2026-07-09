@@ -1,7 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import { useLanguage } from "../i18n/LanguageContext";
 import { Reveal } from "./Reveal";
-import { GithubIcon } from "./BrandIcons";
+import { DiscordIcon, GithubIcon } from "./BrandIcons";
 
 export function Projects() {
   const { t } = useLanguage();
@@ -28,12 +28,23 @@ export function Projects() {
                   </span>
                 ))}
               </div>
-              {p.link ? (
-                <a href={p.link} target="_blank" rel="noreferrer" className="project-link">
-                  <GithubIcon size={16} />
-                  GitHub
-                  <ExternalLink size={13} />
-                </a>
+              {p.link || p.discord ? (
+                <div className="project-links">
+                  {p.link && (
+                    <a href={p.link} target="_blank" rel="noreferrer" className="project-link">
+                      <GithubIcon size={16} />
+                      GitHub
+                      <ExternalLink size={13} />
+                    </a>
+                  )}
+                  {p.discord && (
+                    <a href={p.discord} target="_blank" rel="noreferrer" className="project-link">
+                      <DiscordIcon size={16} />
+                      Discord
+                      <ExternalLink size={13} />
+                    </a>
+                  )}
+                </div>
               ) : (
                 <span className="project-link project-link-disabled">{t.projects.confidential}</span>
               )}

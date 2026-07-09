@@ -70,6 +70,7 @@ export interface Translations {
       description: string;
       tech: string[];
       link: string | null;
+      discord?: string;
     }[];
   };
   education: {
@@ -105,7 +106,7 @@ export const translations: Record<Lang, Translations> = {
       title: "Charaf Essayah",
       subtitle:
         "Je transforme des données brutes en décisions : dashboards Power BI, pipelines SQL et flux d'intégration ETL.",
-      badge: "Recherche un CDI — disponible dès septembre 2026",
+      badge: "Recherche un CDI — disponible début octobre 2026",
       ctaPrimary: "Voir mes projets",
       ctaSecondary: "Me contacter",
       location: "Vauréal (95)",
@@ -221,6 +222,7 @@ export const translations: Record<Lang, Translations> = {
             "Conception du site du serveur, développement de scripts Lua et gestion de la base SQL du serveur. Animation d'une communauté de joueurs : recrutement, modération, organisation d'événements.",
           tech: ["Lua", "SQL", "HTML/CSS", "JavaScript"],
           link: "https://github.com/charaaff/hypewl-rp",
+          discord: "https://discord.gg/yd9MgENF8m",
         },
         {
           title: "Application web avec spatialisation de personnages",
@@ -287,7 +289,7 @@ export const translations: Record<Lang, Translations> = {
       title: "Charaf Essayah",
       subtitle:
         "I turn raw data into decisions: Power BI dashboards, SQL pipelines and ETL integration flows.",
-      badge: "Looking for a full-time role — available from September 2026",
+      badge: "Looking for a full-time role — available from early October 2026",
       ctaPrimary: "View my projects",
       ctaSecondary: "Get in touch",
       location: "Vauréal, France",
@@ -403,6 +405,7 @@ export const translations: Record<Lang, Translations> = {
             "Built the server website, developed Lua scripts and manage the server's SQL database. Grew and animated a player community: recruitment, moderation, event organization.",
           tech: ["Lua", "SQL", "HTML/CSS", "JavaScript"],
           link: "https://github.com/charaaff/hypewl-rp",
+          discord: "https://discord.gg/yd9MgENF8m",
         },
         {
           title: "Web App with Character Spatialization",
